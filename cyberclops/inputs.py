@@ -11,13 +11,20 @@ class Anchors:
     A class representing user's seeded input to anchor a search. 
     This includes text-based fields including name, keywords, associations and links.
     Names and keywords are required fields, while associations, links, and notes are optional.
+
+    Attributes:
+        names: Names or aliases of individual.
+        keywords: Keywords related to the individual.
+        associations: Organizations, groups, or other entities the individual is known to be affiliated with.
+        links: Links related to the individual.
+        notes: Additional notes or context about the individual.
     """
 
-    names: list[str] = field(default_factory=list, doc="Names or aliases of individual.")
-    keywords: list[str] = field(default_factory=list, doc="Keywords related to the individual.")
-    associations: list[str] = field(default_factory=list, doc="Organizations, groups, or other entities the individual is known to be affiliated with.")
-    links: list[str] = field(default_factory=list, doc="Links related to the individual.")
-    notes: str = field(default="", doc="Additional notes or context about the individual.")
+    names: list[str] = field(default_factory=list)
+    keywords: list[str] = field(default_factory=list)
+    associations: list[str] = field(default_factory=list)
+    links: list[str] = field(default_factory=list)
+    notes: str = field(default="")
 
     
     def __post_init__(self):
