@@ -7,7 +7,3 @@ Panopticon is a self-audit tool for tracing footsteps in the digital realm, infe
 ## Scope
 
 Panopticon audits only the person running it. It does not profile other people, and searches start only from verified anchors.
-
-## Status
-
-Early development. Input validation (`panopticon/inputs.py`) is in place; collectors and reporting are not yet built.
